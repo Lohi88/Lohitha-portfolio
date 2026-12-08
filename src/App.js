@@ -217,7 +217,7 @@ function App() {
 
        <a
   className="nav-cta"
-  href="https://drive.google.com/file/d/1R1bRPn8awtRsB_JjPhrtzDgGqB8F5gor/view?usp=sharing"
+  href="https://drive.google.com/file/d/1aIjSv6evsnU6lvUrJrZr8_gOA_nZmcoo/view?usp=sharing"
   target="_blank"
   rel="noopener noreferrer"
   data-testid="nav-resume-cta"
@@ -254,7 +254,7 @@ function App() {
             ))}
 
            <a
-  href="https://drive.google.com/file/d/1R1bRPn8awtRsB_JjPhrtzDgGqB8F5gor/view?usp=sharing"
+  href="https://drive.google.com/file/d/1aIjSv6evsnU6lvUrJrZr8_gOA_nZmcoo/view?usp=sharing"
   target="_blank"
   rel="noopener noreferrer"
   className="mobile-resume-link"
@@ -560,7 +560,7 @@ function App() {
                 transition={{ duration: 0.8, delay: 0.45 }}
               >
                <a
-  href="https://drive.google.com/file/d/1R1bRPn8awtRsB_JjPhrtzDgGqB8F5gor/view?usp=sharing"
+  href="https://drive.google.com/file/d/1aIjSv6evsnU6lvUrJrZr8_gOA_nZmcoo/view?usp=sharing"
   target="_blank"
   rel="noopener noreferrer"
   className="intro-button"
