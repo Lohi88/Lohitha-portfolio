@@ -589,11 +589,11 @@ function App() {
               <div className="intro-image-frame">
                 <img src={portrait} alt="Creative workspace" />
 
-                <div className="intro-image-note">
-                  Open to
-                  <br />
-                  <strong>Opportunities ↗</strong>
-                </div>
+               <div className="intro-image-note">
+  Open to
+  <br />
+  <a href="#contact" style={{ color: "#5145ed", fontWeight: 700 }}>Opportunities ↗</a>
+</div>
               </div>
 
               <div className="intro-image-stamp">
