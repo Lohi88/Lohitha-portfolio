@@ -14,8 +14,8 @@ import {
 import { Toaster, toast } from "sonner";
 import "@/App.css";
 
-const portrait =
-  "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1000&q=85";
+
+  const portrait = "/profile.jpg";
 
 const projects = [
   {
